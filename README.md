@@ -1,6 +1,6 @@
 # Prantik Paul
 
-**Project Engineer, Embedded Systems** at THiNK Global Limited, Dhaka, Bangladesh
+**Project Engineer, Embedded Systems** at THiNK Global Limited, Dhaka, Bangladesh<br>
 B.Sc. in Electrical and Electronic Engineering, BUET (2025)
 
 I work on STM32 firmware, FPGA design on Xilinx Zynq, and running computer vision models on edge hardware. My research covers clinical NLP, speech recognition and quantitative MRI.
