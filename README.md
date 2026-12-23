@@ -17,11 +17,11 @@ I work on STM32 firmware, FPGA design on Xilinx Zynq, and running computer visio
 
 ## Academic projects (BUET)
 
+- **[ARM single-cycle processor visualizer](https://github.com/LazarusArc/single-cycle-processor-visualizer):** ESP32 driving two 64x64 LED matrices\*
+- **[Smart waste management robot](https://github.com/LazarusArc/line-following-pick-and-place-robot):** line-following Arduino robot with a 6-DOF arm (with Aliva)
 - **Autonomous car:** CNN-based steering with traffic signal and stop sign detection on a Raspberry Pi (team project with Anindha Dhar and others, [demo video](https://www.youtube.com/watch?v=CkmVLyX_thQ))
-- **ARM single-cycle processor visualizer:** ESP32 driving two 64x64 LED matrices\*
 - **Bangla number plate detection:** template matching in MATLAB\*
 - **5-storey elevator call logic:** priority encoders and logic gates, designed in Proteus\*
-- **Waste management robot:** Arduino with a 6-DOF arm
 - **Single-phase variable frequency drive**
 
 \* Team projects with [Khondaker Nafis Ahmed](https://github.com/KhNafisAhmed), Kazi Mubashir Tazwar and Manjur Muntasir.
